@@ -1,6 +1,5 @@
 # ☕ The Coffee Club - Website
 
-![Coffee Banner](img/logo.png)
 
 ## 📖 The Back Story
 
